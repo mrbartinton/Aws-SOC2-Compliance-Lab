@@ -1,0 +1,8 @@
+# Inline #checkov:skip comments carry the written justification for each accepted risk.
+# Those justifications are part of the evidence package.
+framework:
+  - terraform
+  - github_actions
+quiet: true
+compact: true
+download-external-modules: false

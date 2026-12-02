@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars (git-ignored) and fill in.
+region             = "us-east-2" # your project Region, see AWS Settings > Project > Additional info
+name_prefix        = "soc2lab"
+owner              = "your-name"
+github_repo        = "your-github-user/aws-soc2-compliance-lab"
+alert_email        = "you@example.com"
+monthly_budget_usd = 20
+
+# Feature flags (enable_ec2_workload, config_recording_frequency) are NOT set here.
+# CI never sees this file, so flags live as defaults in variables.tf and change through PRs.
+
+# Phase 6 only: values from Vanta's AWS connection screen
+enable_vanta_role            = false
+vanta_aws_account_id         = "000000000000"
+vanta_external_id            = ""
+vanta_role_name              = "vanta-auditor"
+vanta_additional_policy_json = ""
